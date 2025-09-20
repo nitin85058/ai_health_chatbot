@@ -1,0 +1,10 @@
+- [ ] Remove healthcare_nlp_client.py
+- [ ] Remove dxgpt_client.py
+- [ ] Remove maps_client.py
+- [ ] Remove search_client.py (medicine search)
+- [ ] Remove disclaimers.py
+- [ ] Modify gemini_client.py to remove healthcare-specific logic
+- [ ] Modify aggregator.py to remove healthcare intents and API calls
+- [ ] Update requirements.txt to remove healthcare-related dependencies
+- [ ] Test the app to ensure it starts without errors
+- [ ] Verify that healthcare features are removed
